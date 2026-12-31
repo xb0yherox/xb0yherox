@@ -9,4 +9,4 @@ hiii you may know me as lola/amber/wynter OR esme!!!
 
 
 
-pls be kind to me im
+pls be kind to me im quite the sensitive one
